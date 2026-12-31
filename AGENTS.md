@@ -92,3 +92,7 @@ NInfer 是 C++/CUDA 推理引擎，追求功能与数值正确、清晰的所有
 任务结束时删除不再需要的临时文件。
 
 `out/` 保留给模型权重、配套文件及用户明确保留的重要产物，不用于临时实验。
+
+## Error observability
+
+When investigating incidents or changing integrations, error handling, telemetry or alerts, apply `bymav-plugin:error-observability` when available. Distinguish product rules, internal failures and provider responses. Keep internal codes separate from original provider codes. Verify the origin with evidence beyond HTTP status or route, distinguish retries from affected users and confirm recovery by checking the original operation.
